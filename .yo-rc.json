@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.19.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "project-tracker-dashboard",
+    "libraryId": "9a84d695-5362-4c34-9c7e-8aa2a21fbcf0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "ProjectTrackerDashboard",
+    "solutionShortDescription": "ProjectTrackerDashboard description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
